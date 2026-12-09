@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#45121a">
+  <title>Виды и жанры театра — Мир театра</title>
+  <meta name="description" content="Драма, трагедия, комедия, мюзикл, опера, балет, кукольный театр и пантомима: восемь жанров и анатомия спектакля.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.classList.add("theme-dark")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">МТ</span>
+        <span class="brand-text">
+          <span class="brand-title">Мир театра</span>
+          <span class="brand-sub">учебный проект</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Главная</a></li>
+          <li><a class="nav-link" href="history.html">История</a></li>
+          <li><a class="nav-link" href="persons.html">Личности</a></li>
+          <li><a class="nav-link is-active" href="genres.html" aria-current="page">Жанры</a></li>
+          <li><a class="nav-link" href="theatres.html">Театры</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 13.6A8.1 8.1 0 0 1 10.4 4 8.1 8.1 0 1 0 20 13.6z"/></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img src="images/genre-opera.jpg" alt="Ночной оперный спектакль «Кармен»" style="--pos: center 45%" fetchpriority="high">
+      </div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>Жанры</span>
+        </nav>
+        <p class="kicker kicker--light">Раздел 03 — Жанры</p>
+        <h1 id="page-title">Виды и <em>жанры</em></h1>
+        <p class="page-hero__lead">Театр умеет говорить словами, музыкой, телом и даже тишиной. Восемь жанров — восемь способов рассказать одну и ту же историю по-разному.</p>
+        <div class="page-hero__foot">
+          <span>От драмы до пантомимы</span>
+          <span>8 жанров</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Классификация</p>
+            <h2>Театр умеет говорить по-разному</h2>
+          </div>
+          <p class="lead">Жанр — это не ярлык, а договор со зрителем. Он подсказывает, чего ждать: смеха или слёз, музыки или тишины, узнавания или удивления.</p>
+        </div>
+
+        <div class="genres-grid">
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-drama.jpg" alt="Сцена из драматического спектакля, вид из-за кулис">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">01</span>
+              <h3>Драма</h3>
+              <p>Серьёзный разговор о человеке и его выборе. Драма не делит героев на правых и виноватых, а показывает, как трудно бывает поступить по совести.</p>
+              <div class="tags"><span>конфликт</span><span>характер</span><span>диалог</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/masks-ostia.jpg" alt="Античный рельеф с театральными масками">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">02</span>
+              <h3>Трагедия</h3>
+              <p>История о неразрешимом конфликте, где герой платит за свои убеждения. Зритель переживает катарсис — очищение через сочувствие и страх.</p>
+              <div class="tags"><span>катарсис</span><span>рок</span><span>высокий строй</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-comedy.jpg" alt="Сцена из комедийного спектакля «Разбитый кувшин»">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">03</span>
+              <h3>Комедия</h3>
+              <p>Смех как способ увидеть правду. Комедия бывает доброй и злой, бытовой и гротескной, но всегда проверяет героя на прочность.</p>
+              <div class="tags"><span>юмор</span><span>сатира</span><span>гротеск</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-musical.jpg" alt="Сцена из мюзикла «Чикаго»">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">04</span>
+              <h3>Мюзикл</h3>
+              <p>Спектакль, в котором музыка и танец двигают сюжет. Здесь герои не просто говорят о чувствах — они их поют и танцуют.</p>
+              <div class="tags"><span>музыка</span><span>танец</span><span>шоу</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/opera-painting.jpg" alt="Живописная сцена оперного празднества XVIII века">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">05</span>
+              <h3>Опера</h3>
+              <p>Слово, музыка и оркестр сливаются в одно. Опера требует от певца актёрской игры, а от зрителя — готовности слушать историю голосом.</p>
+              <div class="tags"><span>вокал</span><span>оркестр</span><span>либретто</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-ballet.jpg" alt="Картина Эдгара Дега «Балетный класс»">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">06</span>
+              <h3>Балет</h3>
+              <p>История, рассказанная телом. В балете нет слов, но есть музыка, пластика и пантомима, которые говорят не менее точно.</p>
+              <div class="tags"><span>пластика</span><span>музыка</span><span>пантомима</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-puppet.jpg" alt="Кукольный театр с марионетками">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">07</span>
+              <h3>Кукольный театр</h3>
+              <p>Кукла оживает в руках актёра. За ширмой или на сцене она может рассказать о человеке больше, чем живой актёр.</p>
+              <div class="tags"><span>марионетка</span><span>ширма</span><span>гротеск</span></div>
+            </div>
+          </article>
+
+          <article class="genre-card" data-tilt data-reveal>
+            <div class="genre-media">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/genre-mime.jpg" alt="Марсель Марсо в образе мима">
+            </div>
+            <div class="genre-body">
+              <span class="genre-num">08</span>
+              <h3>Пантомима</h3>
+              <p>Театр без слов. Жест, мимика и тишина заставляют зрителя додумывать — и именно в этом сила пантомимы.</p>
+              <div class="tags"><span>жест</span><span>мимика</span><span>тишина</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bright">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">За кулисами</p>
+            <h2>Анатомия спектакля</h2>
+          </div>
+          <p class="lead">Каким бы ни был жанр, спектакль собирается из нескольких слоёв. Уберите один — и рассыплется целое.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step" data-reveal>
+            <h3>Драматургия</h3>
+            <p>Пьеса, текст и конфликт. Здесь у истории появляется скелет, а у героев — цель и препятствие.</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Режиссура</h3>
+            <p>Замысел, ритм и работа с актёром. Режиссёр собирает разрозненные детали в единое высказывание.</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Сценография и свет</h3>
+            <p>Пространство, декорации, костюмы и свет. Они создают мир, в котором история становится возможной.</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Актёрская игра</h3>
+            <p>То, ради чего всё затевалось. Живой человек на сцене — единственный элемент, который нельзя заменить.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Небольшой словарь</p>
+            <h2>Как устроен зал</h2>
+          </div>
+          <p class="lead">Шесть слов, которые полезно знать перед первым походом в театр. С ними программка перестаёт быть загадкой.</p>
+        </div>
+
+        <dl class="glossary" data-reveal>
+          <div class="term">
+            <dt>Партер</dt>
+            <dd>Места в зрительном зале перед сценой, ниже остальных ярусов.</dd>
+          </div>
+          <div class="term">
+            <dt>Бельэтаж</dt>
+            <dd>Первый ярус зрительного зала над партером и амфитеатром.</dd>
+          </div>
+          <div class="term">
+            <dt>Авансцена</dt>
+            <dd>Передняя часть сцены между занавесом и зрительным залом.</dd>
+          </div>
+          <div class="term">
+            <dt>Рампа</dt>
+            <dd>Нижний ряд осветительных приборов вдоль переднего края сцены.</dd>
+          </div>
+          <div class="term">
+            <dt>Софит</dt>
+            <dd>Осветительный прибор, подвешенный над сценой и направленный вниз.</dd>
+          </div>
+          <div class="term">
+            <dt>Антракт</dt>
+            <dd>Перерыв между действиями спектакля — время выдохнуть и обсудить увиденное.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Интерактивный тест -->
+    <section class="section section--bright" id="quiz">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Интерактив</p>
+            <h2>Какой жанр вам ближе?</h2>
+          </div>
+          <p class="lead">Три вопроса — и маленький спектакль о ваших вкусах. Правильных ответов нет: как и в театре, главное здесь — искренность.</p>
+        </div>
+
+        <div class="quiz" id="quizBox" data-reveal>
+          <div class="quiz-progress" aria-hidden="true"><span id="quizProgressBar"></span></div>
+          <p class="quiz-step" id="quizStep" aria-live="polite">Вопрос 1 из 3</p>
+          <h3 class="quiz-question" id="quizQuestion"></h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <noscript><p class="quiz-step">Для прохождения теста включите JavaScript в браузере.</p></noscript>
+          <div class="quiz-result" id="quizResult" hidden>
+            <p class="quiz-result-kicker">Ваш жанр</p>
+            <h3 id="quizResultTitle"></h3>
+            <p id="quizResultText"></p>
+            <button class="btn quiz-restart" id="quizRestart" type="button">Пройти ещё раз</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote data-reveal>Спектакль живёт только здесь и сейчас.
+          <cite>Театральная поговорка</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">МТ</span>
+            <span class="brand-text">
+              <span class="brand-title">Мир театра</span>
+              <span class="brand-sub">учебный проект</span>
+            </span>
+          </a>
+          <div class="footer-title">Мир театра</div>
+          <p>Пять разделов о сцене, людях и времени. Учебный проект по теме «Мир театра».</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История театра</a></li>
+            <li><a href="persons.html">Выдающиеся личности</a></li>
+            <li><a href="genres.html">Виды и жанры</a></li>
+            <li><a href="theatres.html">Легендарные театры</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">О проекте</h3>
+          <p class="footer-note">Курсовая работа, 3 семестр. Материалы собраны по открытым источникам. Изображения — Wikimedia Commons, свободные лицензии.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Мир театра</span>
+        <span>Создатель: Котова Т.И. · ИКБО-22-25</span>
+        <span>Сделано с уважением к театру</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

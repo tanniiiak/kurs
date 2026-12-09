@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#45121a">
+  <title>Мир театра — история, люди, жанры и великие сцены</title>
+  <meta name="description" content="Учебный проект о театральном искусстве: история театра, выдающиеся личности, виды и жанры, легендарные театры мира.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.classList.add("theme-dark")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+  <div class="curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header site-header--overlay" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">МТ</span>
+        <span class="brand-text">
+          <span class="brand-title">Мир театра</span>
+          <span class="brand-sub">учебный проект</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="index.html" aria-current="page">Главная</a></li>
+          <li><a class="nav-link" href="history.html">История</a></li>
+          <li><a class="nav-link" href="persons.html">Личности</a></li>
+          <li><a class="nav-link" href="genres.html">Жанры</a></li>
+          <li><a class="nav-link" href="theatres.html">Театры</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 13.6A8.1 8.1 0 0 1 10.4 4 8.1 8.1 0 1 0 20 13.6z"/></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Главный экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="images/hero-main.jpg" alt="Зрительный зал и сцена театра Гранд-Опера в Париже" fetchpriority="high">
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-eyebrow">
+          <span>Театр · искусство живого действия</span>
+          <span>Выпуск 01 · 2026</span>
+        </div>
+
+        <h1 id="hero-title">Мир <em>театра</em></h1>
+
+        <div class="hero-bottom">
+          <div>
+            <p class="hero-lead">Сцена, занавес, свет — и история, которая рождается здесь и сейчас. Пять разделов о том, как театр стал тем, чем он является: от античных амфитеатров до спектаклей, где зритель становится частью действия.</p>
+            <div class="hero-actions">
+              <a class="btn" href="history.html">
+                История театра
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="persons.html">Выдающиеся личности</a>
+            </div>
+          </div>
+
+          <div class="hero-meta">
+            <span><b>5</b> разделов</span>
+            <span><b>2500</b> лет истории</span>
+            <span>Курсовая · 3 семестр</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Листайте</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- О театре -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-copy" data-reveal>
+            <p class="kicker">01 — О театре</p>
+            <h2>Искусство, которое нельзя повторить</h2>
+            <div class="prose">
+              <p class="dropcap">Театр — это не просто здание с занавесом и сценой. Это место, где человек рассказывает человеку о том, что значит быть человеком. Здесь нет дублей и пауз: каждый спектакль существует один раз — в тот вечер, когда зритель и актёр встречаются в одном зале.</p>
+              <p>За две с половиной тысячи лет театр пережил взлёты и запреты, научился говорить языком музыки, пластики и куклы, породил великие школы и великих мастеров. Но суть осталась прежней: живое действие, которое невозможно записать и невозможно повторить.</p>
+            </div>
+          </div>
+
+          <figure class="intro-figure figure" data-reveal>
+            <img loading="lazy" decoding="async" class="js-zoom" src="images/vienna-auditorium.jpg" alt="Зрительный зал Венской государственной оперы">
+            <figcaption>Венская опера · зрительный зал и сцена</figcaption>
+          </figure>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stat">
+            <b>V в. до н.э.</b>
+            <span>рождение европейского театра</span>
+          </div>
+          <div class="stat">
+            <b>5</b>
+            <span>разделов о театральном искусстве</span>
+          </div>
+          <div class="stat">
+            <b>6</b>
+            <span>великих театров мира</span>
+          </div>
+          <div class="stat">
+            <b>9</b>
+            <span>имён, изменивших сцену</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Путеводитель -->
+    <section class="section section--bright">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">02 — Путеводитель</p>
+            <h2>Пять страниц —<br>один разговор о театре</h2>
+          </div>
+          <p class="lead">Начните с того, что интересно именно вам: с истории, с людей, с жанров или с великих сцен. Все разделы связаны между собой — как сцены одного спектакля.</p>
+        </div>
+
+        <div class="guide-grid">
+          <a class="guide-card" data-tilt href="history.html" data-reveal>
+            <img loading="lazy" decoding="async" src="images/dionysus.jpg" alt="Руины театра Диониса в Афинах">
+            <div class="guide-card__body">
+              <span class="guide-card__num">01 / История</span>
+              <h3>История театра</h3>
+              <p>От праздников в честь Диониса до цифровой сценографии: восемь эпох, которые изменили сцену.</p>
+              <span class="guide-card__go">Смотреть раздел
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="guide-card" data-tilt href="persons.html" data-reveal>
+            <img loading="lazy" decoding="async" src="images/bernhardt-hamlet.jpg" alt="Сара Бернар в роли Гамлета">
+            <div class="guide-card__body">
+              <span class="guide-card__num">02 / Люди</span>
+              <h3>Выдающиеся личности</h3>
+              <p>Драматурги, режиссёры и актёры, без которых сегодняшний театр выглядел бы иначе.</p>
+              <span class="guide-card__go">Смотреть раздел
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="guide-card" data-tilt href="genres.html" data-reveal>
+            <img loading="lazy" decoding="async" src="images/genre-ballet.jpg" alt="Картина Эдгара Дега «Балетный класс»">
+            <div class="guide-card__body">
+              <span class="guide-card__num">03 / Жанры</span>
+              <h3>Виды и жанры</h3>
+              <p>Драма и комедия, опера и балет, куклы и пантомима — восемь способов рассказать историю.</p>
+              <span class="guide-card__go">Смотреть раздел
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="guide-card" data-tilt href="theatres.html" data-reveal>
+            <img loading="lazy" decoding="async" src="images/theatre-bolshoi.jpg" alt="Большой театр в Москве">
+            <div class="guide-card__body">
+              <span class="guide-card__num">04 / Сцены</span>
+              <h3>Легендарные театры</h3>
+              <p>Шесть сцен, которые стоит увидеть хотя бы раз: от Большого до Сиднейской оперы.</p>
+              <span class="guide-card__go">Смотреть раздел
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="quote-band">
+      <div class="container">
+        <blockquote data-reveal>Весь мир — театр, а люди в нём — актёры.
+          <cite>Уильям Шекспир · «Как вам это понравится»</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Интерактив</p>
+            <h2>Письмо в антракте</h2>
+          </div>
+          <p class="lead">Остались вопросы о театре или о проекте? Напишите — форма проверит адрес и подскажет, если что-то забыли.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal novalidate>
+          <div class="form-field">
+            <label for="contactName">Имя</label>
+            <input type="text" id="contactName" name="name" required autocomplete="name" aria-describedby="contactNameError">
+            <span class="form-error" id="contactNameError" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="contactEmail">Электронная почта</label>
+            <input type="email" id="contactEmail" name="email" required autocomplete="email" aria-describedby="contactEmailError">
+            <span class="form-error" id="contactEmailError" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="contactMessage">Сообщение</label>
+            <textarea id="contactMessage" name="message" required aria-describedby="contactMessageError"></textarea>
+            <span class="form-error" id="contactMessageError" aria-live="polite"></span>
+          </div>
+          <button class="btn" type="submit">
+            Отправить письмо
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="form-success" id="contactSuccess" hidden>
+          <h3>Письмо отправлено</h3>
+          <p>Спасибо! Ответ будет ждать вас после третьего звонка.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финальный блок -->
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing__media">
+        <img loading="lazy" decoding="async" class="js-zoom" src="images/redford-theatre.jpg" alt="Исторический зрительный зал с красным занавесом">
+      </div>
+      <div class="closing__body" data-reveal>
+        <p class="kicker">03 — Начните с истории</p>
+        <h2 id="closing-title">Театр начинается с любопытства</h2>
+        <p>С вопроса «а что было раньше?» — и с первой страницы, на которой античный амфитеатр превращается в современную сцену.</p>
+        <a class="btn" href="history.html">
+          Перейти к истории
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">МТ</span>
+            <span class="brand-text">
+              <span class="brand-title">Мир театра</span>
+              <span class="brand-sub">учебный проект</span>
+            </span>
+          </a>
+          <div class="footer-title">Мир театра</div>
+          <p>Пять разделов о сцене, людях и времени. Учебный проект по теме «Мир театра».</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История театра</a></li>
+            <li><a href="persons.html">Выдающиеся личности</a></li>
+            <li><a href="genres.html">Виды и жанры</a></li>
+            <li><a href="theatres.html">Легендарные театры</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">О проекте</h3>
+          <p class="footer-note">Курсовая работа, 3 семестр. Материалы собраны по открытым источникам. Изображения — Wikimedia Commons, свободные лицензии.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Мир театра</span>
+        <span>Создатель: Котова Т.И. · ИКБО-22-25</span>
+        <span>Сделано с уважением к театру</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

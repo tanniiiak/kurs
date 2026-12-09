@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#45121a">
+  <title>Выдающиеся личности — Мир театра</title>
+  <meta name="description" content="Драматурги, режиссёры и актёры, изменившие театр: Шекспир, Мольер, Сара Бернар, Станиславский, Мейерхольд, Раневская и другие.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.classList.add("theme-dark")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">МТ</span>
+        <span class="brand-text">
+          <span class="brand-title">Мир театра</span>
+          <span class="brand-sub">учебный проект</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Главная</a></li>
+          <li><a class="nav-link" href="history.html">История</a></li>
+          <li><a class="nav-link is-active" href="persons.html" aria-current="page">Личности</a></li>
+          <li><a class="nav-link" href="genres.html">Жанры</a></li>
+          <li><a class="nav-link" href="theatres.html">Театры</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 13.6A8.1 8.1 0 0 1 10.4 4 8.1 8.1 0 1 0 20 13.6z"/></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img src="images/bernhardt-hamlet.jpg" alt="Сара Бернар в роли Гамлета" style="--pos: center 22%" fetchpriority="high">
+      </div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>Личности</span>
+        </nav>
+        <p class="kicker kicker--light">Раздел 02 — Люди</p>
+        <h1 id="page-title">Выдающиеся <em>личности</em></h1>
+        <p class="page-hero__lead">Драматурги, режиссёры и актёры, без которых сегодняшний театр выглядел бы иначе. Девять имён — девять способов изменить сцену.</p>
+        <div class="page-hero__foot">
+          <span>Драматурги · режиссёры · актёры</span>
+          <span>9 имён</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Галерея имён</p>
+            <h2>Театр делают люди</h2>
+          </div>
+          <p class="lead">Одни придумывали, как рассказать историю. Другие придумывали, как её сыграть. Третьи делали так, чтобы зритель поверил. Вот девять имён, с которых удобно начать.</p>
+        </div>
+
+        <div class="persons-grid">
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/shakespeare.jpg" alt="Портрет Уильяма Шекспира" data-caption="Уильям Шекспир · портрет Джона Тейлора">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Драматург · поэт · актёр</span>
+              <h3 class="person-name">Уильям Шекспир</h3>
+              <span class="person-years">1564–1616</span>
+              <p class="person-text">Английский драматург, чьи пьесы вот уже четыре века не сходят со сцены. Соединил высокое и низкое, трагедию и шутку — и создал язык, на котором театр говорит до сих пор.</p>
+              <p class="person-works"><strong>Ключевые пьесы:</strong> «Гамлет», «Отелло», «Король Лир»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/moliere.jpg" alt="Портрет Мольера" data-caption="Мольер · портрет Пьера Миньяра">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Комедиограф · актёр</span>
+              <h3 class="person-name">Мольер</h3>
+              <span class="person-years">1622–1673</span>
+              <p class="person-text">Французский комедиограф и руководитель труппы. Сделал комедию серьёзным искусством: за смехом его «Тартюфа» и «Мизантропа» — точный взгляд на человеческие слабости.</p>
+              <p class="person-works"><strong>Ключевые пьесы:</strong> «Тартюф», «Мизантроп», «Дон Жуан»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/bernhardt.jpg" alt="Портрет Сары Бернар" data-caption="Сара Бернар · фотография Надара, 1864">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Актриса</span>
+              <h3 class="person-name">Сара Бернар</h3>
+              <span class="person-years">1844–1923</span>
+              <p class="person-text">«Божественная Сара» — актриса, для которой сцена была второй жизнью. Играла Гамлета и Федру, гастролировала по всему миру и превратила актёрскую профессию в легенду.</p>
+              <p class="person-works"><strong>Известные роли:</strong> Гамлет, Федра, Орлёнок</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/stanislavski.jpg" alt="Портрет Константина Станиславского" data-caption="Константин Станиславский">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Режиссёр · педагог</span>
+              <h3 class="person-name">Константин Станиславский</h3>
+              <span class="person-years">1863–1938</span>
+              <p class="person-text">Соучредитель Московского Художественного театра. Его «система» научила актёра искать правду чувств и жить на сцене, а не изображать — и до сих пор остаётся основой актёрской школы.</p>
+              <p class="person-works"><strong>Ключевые работы:</strong> «Чайка», «На дне», «Вишнёвый сад»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/nemirovich.jpg" alt="Портрет Владимира Немировича-Данченко" data-caption="Владимир Немирович-Данченко">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Режиссёр · драматург</span>
+              <h3 class="person-name">Владимир Немирович-Данченко</h3>
+              <span class="person-years">1858–1943</span>
+              <p class="person-text">Второй соучредитель МХТ, режиссёр и педагог. Умел соединить литературу и сцену: именно его работа с Чеховым подарила театру новую драматургию и новый темп жизни.</p>
+              <p class="person-works"><strong>Ключевые работы:</strong> «Чайка», «Дядя Ваня», «Три сестры»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/komissarzhevskaya.jpg" alt="Портрет Веры Комиссаржевской" data-caption="Вера Комиссаржевская · 1906">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Актриса</span>
+              <h3 class="person-name">Вера Комиссаржевская</h3>
+              <span class="person-years">1864–1910</span>
+              <p class="person-text">Актриса, которую называли трагической музой русской сцены. Её героини — от Нины Заречной до героинь Ибсена — соединяли хрупкость и силу, а собственный театр стал местом смелых экспериментов.</p>
+              <p class="person-works"><strong>Известные роли:</strong> Нина Заречная, Гедда Габлер, Лариса</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/meyerhold.jpg" alt="Портрет Всеволода Мейерхольда" data-caption="Всеволод Мейерхольд">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Режиссёр · реформатор</span>
+              <h3 class="person-name">Всеволод Мейерхольд</h3>
+              <span class="person-years">1874–1940</span>
+              <p class="person-text">Ученик Станиславского и его главный оппонент. Придумал биомеханику, заменил декорации конструкцией и доказал, что театр может быть условным, острым и политическим.</p>
+              <p class="person-works"><strong>Ключевые постановки:</strong> «Маскарад», «Ревизор», «Лес»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/ranevskaya.jpg" alt="Портрет Фаины Раневской" data-caption="Фаина Раневская">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Актриса</span>
+              <h3 class="person-name">Фаина Раневская</h3>
+              <span class="person-years">1896–1984</span>
+              <p class="person-text">Актриса, в которой комедийный дар соединился с трагической глубиной. Фразы её героинь разошлись на цитаты, а роли в Театре Моссовета стали эталоном сценической правды.</p>
+              <p class="person-works"><strong>Ключевые роли:</strong> «Дальше — тишина», «Странная миссис Сэвидж»</p>
+            </div>
+          </article>
+
+          <article class="person-card" data-tilt data-reveal>
+            <div class="person-photo">
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/brecht.jpg" alt="Портрет Бертольта Брехта" data-caption="Бертольт Брехт">
+            </div>
+            <div class="person-body">
+              <span class="person-role">Драматург · режиссёр</span>
+              <h3 class="person-name">Бертольт Брехт</h3>
+              <span class="person-years">1898–1956</span>
+              <p class="person-text">Создатель «эпического театра». Придумал эффект отчуждения, чтобы зритель не сопереживал слепо, а думал и задавал вопросы, — и этим изменил театр XX века.</p>
+              <p class="person-works"><strong>Ключевые пьесы:</strong> «Трёхгрошовая опера», «Мамаша Кураж», «Жизнь Галилея»</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote data-reveal>Не верю!
+          <cite>Константин Станиславский · репетиционная формула</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">МТ</span>
+            <span class="brand-text">
+              <span class="brand-title">Мир театра</span>
+              <span class="brand-sub">учебный проект</span>
+            </span>
+          </a>
+          <div class="footer-title">Мир театра</div>
+          <p>Пять разделов о сцене, людях и времени. Учебный проект по теме «Мир театра».</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История театра</a></li>
+            <li><a href="persons.html">Выдающиеся личности</a></li>
+            <li><a href="genres.html">Виды и жанры</a></li>
+            <li><a href="theatres.html">Легендарные театры</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">О проекте</h3>
+          <p class="footer-note">Курсовая работа, 3 семестр. Материалы собраны по открытым источникам. Изображения — Wikimedia Commons, свободные лицензии.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Мир театра</span>
+        <span>Создатель: Котова Т.И. · ИКБО-22-25</span>
+        <span>Сделано с уважением к театру</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

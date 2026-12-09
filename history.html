@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#45121a">
+  <title>История театра — Мир театра</title>
+  <meta name="description" content="История театра от античных амфитеатров Древней Греции до иммерсивных спектаклей XXI века: восемь эпох, которые изменили сцену.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.classList.add("theme-dark")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">МТ</span>
+        <span class="brand-text">
+          <span class="brand-title">Мир театра</span>
+          <span class="brand-sub">учебный проект</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Главная</a></li>
+          <li><a class="nav-link is-active" href="history.html" aria-current="page">История</a></li>
+          <li><a class="nav-link" href="persons.html">Личности</a></li>
+          <li><a class="nav-link" href="genres.html">Жанры</a></li>
+          <li><a class="nav-link" href="theatres.html">Театры</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 13.6A8.1 8.1 0 0 1 10.4 4 8.1 8.1 0 1 0 20 13.6z"/></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Герой раздела -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img src="images/epidaurus.jpg" alt="Древнегреческий амфитеатр в Эпидавре" style="--pos: center 58%" fetchpriority="high">
+      </div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>История</span>
+        </nav>
+        <p class="kicker kicker--light">Раздел 01 — История</p>
+        <h1 id="page-title">История <em>театра</em></h1>
+        <p class="page-hero__lead">Две с половиной тысячи лет: от хоровых песнопений в честь Диониса до спектаклей, в которых нет чёткой границы между сценой и залом.</p>
+        <div class="page-hero__foot">
+          <span>От античности до XXI века</span>
+          <span>8 эпох · 1 сцена</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Вступление -->
+    <section class="section">
+      <div class="container">
+        <div class="history-intro">
+          <div class="history-intro__side">
+            <figure class="figure" data-reveal>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/masks-mosaic.jpg" alt="Мозаика с театральными масками трагедии и комедии">
+              <figcaption>Маски трагедии и комедии · римская мозаика</figcaption>
+            </figure>
+          </div>
+
+          <div data-reveal>
+            <p class="history-intro__big">Театр не появился в один день. Он рождался из ритуала, спорил с религией, служил королям и площадям — и каждый раз заново придумывал, <em>как рассказать историю</em>.</p>
+            <div class="prose">
+              <p>У театра нет одного автора и одной даты рождения. Его корни — в обрядах, песнях и шествиях, которыми люди отмечали смену времён года и обращались к богам. Но там, где ритуал превращается в зрелище, а зритель отделяется от участника, начинается театр.</p>
+              <p>Ниже — восемь эпох. Это не строгая хронология, а скорее повороты сцены: каждый из них менял то, как театр выглядит, кто в нём работает и о чём ему позволено говорить.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Таймлайн -->
+    <section class="section section--tight" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Хроника</p>
+            <h2 id="timeline-title">Восемь поворотов сцены</h2>
+          </div>
+          <p class="lead">Открытые амфитеатры, рыночные площади, придворные залы и чёрные коробки сцены — у каждой эпохи было своё место для театра.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">V–IV вв. до н.э.</span>
+              <h3>Древняя Греция</h3>
+              <p>Театр родился из празднеств в честь бога Диониса. В 534 году до н. э. актёр Феспид впервые отделил монолог от хора — так появился первый актёр. Представления шли под открытым небом, а Эсхил, Софокл и Еврипид превратили миф в трагедию.</p>
+              <p class="timeline-fact">Театр Диониса в Афинах вмещал около 17 тысяч зрителей — сопоставимо с современным концертным залом.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/dionysus.jpg" alt="Руины театра Диониса в Афинах">
+                <figcaption>Театр Диониса · Афины</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">III в. до н.э. — V в. н.э.</span>
+              <h3>Древний Рим</h3>
+              <p>Римляне унаследовали греческую традицию, но сделали зрелище более зрелищным. Появились огромные каменные театры, пантомима и кровавые постановки. Плавт и Теренций писали комедии, Сенека — трагедии, а актёрская профессия надолго стала занятием без большого почёта.</p>
+              <p class="timeline-fact">Римский театр Марцелла вмещал до 20 тысяч человек, а его каменный зрительный зал сохранился до наших дней.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/masks-ostia.jpg" alt="Античный рельеф с театральными масками из Остии">
+                <figcaption>Театральные маски · Остия Антика</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">IX–XV вв.</span>
+              <h3>Средневековье</h3>
+              <p>С падением Рима театр не исчез, а ушёл на площадь. Церковь сначала запрещала зрелища, потом взяла их в свои руки: литургическая драма выросла в мистерии и моралите. Рядом работали бродячие актёры — гистрионы, жонглёры и скоморохи.</p>
+              <p class="timeline-fact">Мистерии играли на телегах у соборов, а представление могло длиться несколько дней.</p>
+            </div>
+            <div class="timeline-media">
+              <div class="timeline-note">
+                <span>«</span>
+                <p>Играли на телегах, у соборов и на рыночных площадях — театр выходил к людям сам.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">XVI–XVII вв.</span>
+              <h3>Возрождение</h3>
+              <p>В Италии расцвела комедия дель арте с её масками и импровизацией, в Англии появился «Глобус», а в Испании — Лопе де Вега. Шекспир соединил высокое и низкое, трагедию и шутку, и создал пьесы, которые играют до сих пор.</p>
+              <p class="timeline-fact">«Глобус» вмещал около 3 тысяч зрителей; часть публики стояла прямо у сцены, за один пенни.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/globe-interior.jpg" alt="Внутренний двор Шекспировского театра «Глобус»">
+                <figcaption>Шекспировский «Глобус» · Лондон</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">XVII–XVIII вв.</span>
+              <h3>Классицизм и Просвещение</h3>
+              <p>Театр становится придворным и школьным искусством. Мольер, Расин и Корнель подчиняют пьесу строгим правилам, в 1680 году возникает «Комеди Франсез». В Италии рождается опера, а в Германии Гёте и Шиллер спорят о том, каким должен быть национальный театр.</p>
+              <p class="timeline-fact">Первая опера, «Дафна» Якопо Пери, была поставлена около 1598 года — театр получил новый голос.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/opera-painting.jpg" alt="Живописная сцена музыкального празднества XVIII века">
+                <figcaption>Музыкальное празднество · Джованни Паоло Паннини, 1747</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">XIX век</span>
+              <h3>Романтизм и звёзды</h3>
+              <p>Театр становится искусством переживания. На сцене царят романтические герои, мелодрама и водевиль, а актёры превращаются в звёзд: Сара Бернар, Эллен Терри, Мария Ермолова. В конце века рождается режиссёрский театр — и натурализм приходит на смену красивой условности.</p>
+              <p class="timeline-fact">В 1876 году Вагнер открыл в Байройте собственный театр, где зрители впервые сидели в полной темноте.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/bernhardt.jpg" alt="Портрет Сары Бернар">
+                <figcaption>Сара Бернар · фотография Надара, 1864</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">XX век</span>
+              <h3>Режиссёр становится автором</h3>
+              <p>В 1898 году Станиславский и Немирович-Данченко основали Московский Художественный театр, и на сцене появилась «четвёртая стена». Мейерхольд спорил с ней конструкцией и биомеханикой, Брехт — эффектом отчуждения, а театр абсурда — самой логикой драмы. Рядом рос мюзикл.</p>
+              <p class="timeline-fact">Премьера «Чайки» Чехова в МХТ в 1898 году стала началом новой театральной эпохи.</p>
+            </div>
+            <div class="timeline-media">
+              <figure class="figure">
+                <img loading="lazy" decoding="async" class="js-zoom" src="images/mat-building.jpg" alt="Здание Московского Художественного театра, 1902 год">
+                <figcaption>Московский Художественный театр · 1902</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-body">
+              <span class="timeline-era">XXI век</span>
+              <h3>Театр без границ</h3>
+              <p>Спектакли выходят из зала: иммерсивные постановки, site-specific проекты, цифровая сценография и театр в наушниках. Зритель всё чаще становится участником, а не наблюдателем. Но главное не изменилось — встреча живых людей в одном пространстве и времени.</p>
+              <p class="timeline-fact">Сегодня театр может происходить в квартире, в парке, в вагоне поезда и в виртуальной реальности.</p>
+            </div>
+            <div class="timeline-media">
+              <div class="timeline-note">
+                <span>«</span>
+                <p>Театр будущего — не про технологии, а про присутствие. Всё остальное — инструменты.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="quote-band">
+      <div class="container">
+        <blockquote data-reveal>Театр — это такая кафедра, с которой можно много сказать миру добра.
+          <cite>Николай Гоголь · «Театральный разъезд»</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">МТ</span>
+            <span class="brand-text">
+              <span class="brand-title">Мир театра</span>
+              <span class="brand-sub">учебный проект</span>
+            </span>
+          </a>
+          <div class="footer-title">Мир театра</div>
+          <p>Пять разделов о сцене, людях и времени. Учебный проект по теме «Мир театра».</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История театра</a></li>
+            <li><a href="persons.html">Выдающиеся личности</a></li>
+            <li><a href="genres.html">Виды и жанры</a></li>
+            <li><a href="theatres.html">Легендарные театры</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">О проекте</h3>
+          <p class="footer-note">Курсовая работа, 3 семестр. Материалы собраны по открытым источникам. Изображения — Wikimedia Commons, свободные лицензии.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Мир театра</span>
+        <span>Создатель: Котова Т.И. · ИКБО-22-25</span>
+        <span>Сделано с уважением к театру</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

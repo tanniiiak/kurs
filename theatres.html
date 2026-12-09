@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#45121a">
+  <title>Легендарные театры мира — Мир театра</title>
+  <meta name="description" content="Шесть легендарных театров мира: Большой, Мариинский, Ла Скала, Гранд-Опера, Метрополитен-опера и Сиднейский оперный театр.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.classList.add("theme-dark")}}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">МТ</span>
+        <span class="brand-text">
+          <span class="brand-title">Мир театра</span>
+          <span class="brand-sub">учебный проект</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Главная</a></li>
+          <li><a class="nav-link" href="history.html">История</a></li>
+          <li><a class="nav-link" href="persons.html">Личности</a></li>
+          <li><a class="nav-link" href="genres.html">Жанры</a></li>
+          <li><a class="nav-link is-active" href="theatres.html" aria-current="page">Театры</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема">
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 13.6A8.1 8.1 0 0 1 10.4 4 8.1 8.1 0 1 0 20 13.6z"/></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img src="images/theatre-garnier.jpg" alt="Фасад Парижской оперы Гарнье" style="--pos: center 52%" fetchpriority="high">
+      </div>
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <span>Театры</span>
+        </nav>
+        <p class="kicker kicker--light">Раздел 04 — Сцены</p>
+        <h1 id="page-title">Легендарные <em>театры</em></h1>
+        <p class="page-hero__lead">Шесть сцен, которые стоит увидеть хотя бы раз. За каждым фасадом — своя история, свой зал и своё ощущение театра.</p>
+        <div class="page-hero__foot">
+          <span>Москва · Петербург · Милан · Париж · Нью-Йорк · Сидней</span>
+          <span>6 театров</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">География театра</p>
+            <h2>Места, где театр становится событием</h2>
+          </div>
+          <p class="lead">Великий театр — это не только труппа и репертуар. Это ещё и здание, в котором хочется задержаться: лестница, зал, люстра, запах кулис.</p>
+        </div>
+
+        <div class="theatres-list">
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">01</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-bolshoi.jpg" alt="Большой театр в Москве">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Москва · Россия</span>
+              <h3>Большой театр</h3>
+              <p>Главная сцена России и один из символов Москвы. Труппа ведёт историю с 1776 года, а нынешнее здание с квадригой Аполлона на портике было построено в 1825-м и восстановлено после пожара в 1856-м. Здесь шли премьеры Чайковского и Рахманинова, а после реставрации 2011 года историческая сцена вновь принимает оперу и балет.</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Основан</b><span>1776</span></div>
+                <div class="theatre-fact"><b>Здание</b><span>1856</span></div>
+                <div class="theatre-fact"><b>Зал</b><span>≈ 1740 мест</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>Квадрига Аполлона</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">02</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-mariinsky.jpg" alt="Мариинский театр в Санкт-Петербурге">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Санкт-Петербург · Россия</span>
+              <h3>Мариинский театр</h3>
+              <p>Императорская сцена, ставшая домом русской оперы и балета. Здание на Театральной площади открылось в 1860 году и получило имя императрицы Марии Александровны. Здесь звучали премьеры Чайковского и Римского-Корсакова, а балетная труппа воспитала мировых звёзд — от Анны Павловой до Рудольфа Нуреева.</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Открыт</b><span>1860</span></div>
+                <div class="theatre-fact"><b>Зал</b><span>≈ 1600 мест</span></div>
+                <div class="theatre-fact"><b>Сцена</b><span>Опера и балет</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>Легендарная труппа</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">03</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-lascala.jpg" alt="Зрительный зал театра Ла Скала в Милане">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Милан · Италия</span>
+              <h3>Ла Скала</h3>
+              <p>Самый знаменитый оперный дом Италии, открытый в 1778 году. Его зал с позолоченными ложами и прославленной акустикой знает весь мир. Здесь пели Патти, Карузо и Каллас, а премьеры Верди становились событиями для всей страны.</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Открыт</b><span>1778</span></div>
+                <div class="theatre-fact"><b>Зал</b><span>≈ 2000 мест</span></div>
+                <div class="theatre-fact"><b>Архитектор</b><span>Джузеппе Пьермарини</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>Позолоченные ложи</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">04</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-garnier.jpg" alt="Фасад Парижской оперы Гарнье">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Париж · Франция</span>
+              <h3>Гранд-Опера · Пале Гарнье</h3>
+              <p>Оперный дворец, построенный Шарлем Гарнье для Наполеона III и открытый в 1875 году. Парадная лестница, фойе с зеркалами и плафон Марка Шагала 1964 года делают его похожим на театральную шкатулку. Именно здесь происходит действие романа «Призрак Оперы».</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Открыт</b><span>1875</span></div>
+                <div class="theatre-fact"><b>Зал</b><span>1979 мест</span></div>
+                <div class="theatre-fact"><b>Архитектор</b><span>Шарль Гарнье</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>Плафон Шагала</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">05</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-met.jpg" alt="Здание Метрополитен-оперы в Линкольн-центре, Нью-Йорк">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Нью-Йорк · США</span>
+              <h3>Метрополитен-опера</h3>
+              <p>Одна из главных оперных сцен США, основанная в 1880 году. С 1966-го труппа работает в здании Линкольн-центра с огромным залом на 3850 мест и сценой, оснащённой по последнему слову техники. Met одним из первых ввёл титры на спинках кресел — чтобы опера стала понятна каждому.</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Основана</b><span>1880</span></div>
+                <div class="theatre-fact"><b>Здание</b><span>1966</span></div>
+                <div class="theatre-fact"><b>Зал</b><span>≈ 3850 мест</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>Титры Met</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="theatre-row" data-reveal>
+            <div class="theatre-media">
+              <span class="theatre-index">06</span>
+              <img loading="lazy" decoding="async" class="js-zoom" src="images/theatre-sydney.jpg" alt="Сиднейский оперный театр ночью">
+            </div>
+            <div class="theatre-info">
+              <span class="theatre-city">Сидней · Австралия</span>
+              <h3>Сиднейский оперный театр</h3>
+              <p>Символ Австралии и одно из самых узнаваемых зданий XX века. Проект датчанина Йорна Утзона открылся в 1973 году: белые «паруса» облицованы более чем миллионом плиток. Сегодня здесь работают оперная и балетная труппы, а само здание включено в список Всемирного наследия ЮНЕСКО.</p>
+              <div class="theatre-facts">
+                <div class="theatre-fact"><b>Открыт</b><span>1973</span></div>
+                <div class="theatre-fact"><b>Архитектор</b><span>Йорн Утзон</span></div>
+                <div class="theatre-fact"><b>Залы</b><span>5</span></div>
+                <div class="theatre-fact"><b>Особенность</b><span>ЮНЕСКО · 2007</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote data-reveal>Театр начинается с вешалки.
+          <cite>Приписывается Константину Станиславскому</cite>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">МТ</span>
+            <span class="brand-text">
+              <span class="brand-title">Мир театра</span>
+              <span class="brand-sub">учебный проект</span>
+            </span>
+          </a>
+          <div class="footer-title">Мир театра</div>
+          <p>Пять разделов о сцене, людях и времени. Учебный проект по теме «Мир театра».</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Разделы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">История театра</a></li>
+            <li><a href="persons.html">Выдающиеся личности</a></li>
+            <li><a href="genres.html">Виды и жанры</a></li>
+            <li><a href="theatres.html">Легендарные театры</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">О проекте</h3>
+          <p class="footer-note">Курсовая работа, 3 семестр. Материалы собраны по открытым источникам. Изображения — Wikimedia Commons, свободные лицензии.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Мир театра</span>
+        <span>Создатель: Котова Т.И. · ИКБО-22-25</span>
+        <span>Сделано с уважением к театру</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
